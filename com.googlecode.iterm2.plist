@@ -812,6 +812,8 @@
 			</dict>
 			<key>Application Keypad Allowed</key>
 			<false/>
+			<key>Automatically Enable Alternate Mouse Scroll</key>
+			<true/>
 			<key>BM Growl</key>
 			<false/>
 			<key>Background Color</key>
@@ -1108,6 +1110,8 @@
 			<false/>
 			<key>Enable Progress Bars</key>
 			<true/>
+			<key>Enable Triggers in Interactive Apps</key>
+			<false/>
 			<key>Faint Text Alpha (Dark)</key>
 			<real>0.5</real>
 			<key>Faint Text Alpha (Light)</key>
@@ -2051,7 +2055,7 @@
 			<key>Window Type</key>
 			<integer>17</integer>
 			<key>Working Directory</key>
-			<string>/Users/unnme</string>
+			<string>/Users/unnme/Downloads</string>
 		</dict>
 		<dict>
 			<key>ASCII Anti Aliased</key>
@@ -4035,34 +4039,34 @@
 	<integer>0</integer>
 	<key>Workgroups</key>
 	<data>
-	W3sic2Vzc2lvbnMiOlt7InRvb2xiYXJJdGVtcyI6W3sia2luZCI6Im1vZGVTd2l0Y2hl
-	ciJ9LHsia2luZCI6ImdpdFN0YXR1cyJ9LHsia2luZCI6ImF1dG9SZXF1ZXN0UmV2aWV3
-	V2hlbklkbGUifV0sInVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUu
-	bWFpbiIsImtpbmQiOnsia2luZCI6InJvb3QifSwiY29tbWFuZCI6IiIsInVybFN0cmlu
-	ZyI6IiIsImRpc3BsYXlOYW1lIjoiQ2hhdCIsInBlckZpbGVDb21tYW5kIjoiIiwibW9k
-	ZSI6InJlZ3VsYXIifSx7InVuaXF1ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNv
-	ZGUuZGlmZiIsInRvb2xiYXJJdGVtcyI6W3sia2luZCI6Im1vZGVTd2l0Y2hlciJ9LHsi
-	a2luZCI6ImNoYW5nZWRGaWxlU2VsZWN0b3IifSx7ImtpbmQiOiJnaXRCYXNlU2VsZWN0
-	b3IifSx7ImZvcndhcmRTaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHhmNzAzLTB4MzQw
-	MDAwLTB4N2MifSwia2luZCI6Im5hdmlnYXRpb24iLCJyZWxvYWRTaG9ydGN1dCI6eyJz
-	ZXJpYWxpemVkIjoiMHg3Mi0weDEwMDAwMC0weGYifSwiYmFja1Nob3J0Y3V0Ijp7InNl
-	cmlhbGl6ZWQiOiIweGY3MDItMHgzNDAwMDAtMHg3YiJ9fV0sImtpbmQiOnsia2luZCI6
-	InBlZXIifSwiY29tbWFuZCI6ImdpdCBkaWZmdG9vbCAteSAteCB2aW1kaWZmIFxcKGdp
-	dEJhc2UpIiwidXJsU3RyaW5nIjoiIiwiZGlzcGxheU5hbWUiOiJEaWZmIiwicGVyRmls
-	ZUNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlmZiBcXChnaXRCYXNlKSAt
-	LSBcXChmaWxlKSIsInBhcmVudElEIjoiYnVpbHRpbi5jbGF1ZGVDb2RlLm1haW4iLCJt
-	b2RlIjoiZGlmZiJ9LHsidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29k
-	ZS5yZXZpZXciLCJ0b29sYmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7
-	InNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4ZiJ9LCJraW5k
-	IjoicmVsb2FkIn0seyJraW5kIjoiYXV0b1NlbmRDbGlwcGluZ3NXaGVuSWRsZSJ9XSwi
-	a2luZCI6eyJraW5kIjoicGVlciJ9LCJjb21tYW5kIjoiY2xhdWRlIFxcKGNvZGVSZXZp
-	ZXdQcm9tcHQpIC0tYXBwZW5kLXN5c3RlbS1wcm9tcHQtZmlsZSAnXFwoY29kZVJldmll
-	d1N5c3RlbVByb21wdEZpbGUpJyAtLXNldHRpbmdzICdcXChpdGVybTIuYXBwQnVuZGxl
-	UGF0aClcL0NvbnRlbnRzXC9SZXNvdXJjZXNcL2NvZGUtcmV2aWV3LXNldHRpbmdzLnR4
-	dCciLCJ1cmxTdHJpbmciOiIiLCJkaXNwbGF5TmFtZSI6IkNvZGUgUmV2aWV3IiwicGVy
-	RmlsZUNvbW1hbmQiOiIiLCJwYXJlbnRJRCI6ImJ1aWx0aW4uY2xhdWRlQ29kZS5tYWlu
-	IiwibW9kZSI6ImNvZGVSZXZpZXcifV0sIm5hbWUiOiJDbGF1ZGUgQ29kZSIsInVuaXF1
-	ZUlkZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUifV0=
+	W3sic2Vzc2lvbnMiOlt7Im1vZGUiOiJyZWd1bGFyIiwidG9vbGJhckl0ZW1zIjpbeyJr
+	aW5kIjoibW9kZVN3aXRjaGVyIn0seyJraW5kIjoiZ2l0U3RhdHVzIn0seyJraW5kIjoi
+	YXV0b1JlcXVlc3RSZXZpZXdXaGVuSWRsZSJ9XSwia2luZCI6eyJraW5kIjoicm9vdCJ9
+	LCJwZXJGaWxlQ29tbWFuZCI6IiIsImRpc3BsYXlOYW1lIjoiQ2hhdCIsInVuaXF1ZUlk
+	ZW50aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUubWFpbiIsInVybFN0cmluZyI6IiIs
+	ImNvbW1hbmQiOiIifSx7ImNvbW1hbmQiOiJnaXQgZGlmZnRvb2wgLXkgLXggdmltZGlm
+	ZiBcXChnaXRCYXNlKSIsIm1vZGUiOiJkaWZmIiwidG9vbGJhckl0ZW1zIjpbeyJraW5k
+	IjoibW9kZVN3aXRjaGVyIn0seyJraW5kIjoiY2hhbmdlZEZpbGVTZWxlY3RvciJ9LHsi
+	a2luZCI6ImdpdEJhc2VTZWxlY3RvciJ9LHsia2luZCI6Im5hdmlnYXRpb24iLCJiYWNr
+	U2hvcnRjdXQiOnsic2VyaWFsaXplZCI6IjB4ZjcwMi0weDM0MDAwMC0weDdiIn0sInJl
+	bG9hZFNob3J0Y3V0Ijp7InNlcmlhbGl6ZWQiOiIweDcyLTB4MTAwMDAwLTB4ZiJ9LCJm
+	b3J3YXJkU2hvcnRjdXQiOnsic2VyaWFsaXplZCI6IjB4ZjcwMy0weDM0MDAwMC0weDdj
+	In19XSwia2luZCI6eyJraW5kIjoicGVlciJ9LCJwZXJGaWxlQ29tbWFuZCI6ImdpdCBk
+	aWZmdG9vbCAteSAteCB2aW1kaWZmIFxcKGdpdEJhc2UpIC0tIFxcKGZpbGUpIiwiZGlz
+	cGxheU5hbWUiOiJEaWZmIiwidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRl
+	Q29kZS5kaWZmIiwidXJsU3RyaW5nIjoiIiwicGFyZW50SUQiOiJidWlsdGluLmNsYXVk
+	ZUNvZGUubWFpbiJ9LHsiY29tbWFuZCI6ImNsYXVkZSBcXChjb2RlUmV2aWV3TW9kZWxG
+	bGFnKSBcXChjb2RlUmV2aWV3UHJvbXB0KSAtLWFwcGVuZC1zeXN0ZW0tcHJvbXB0LWZp
+	bGUgJ1xcKGNvZGVSZXZpZXdTeXN0ZW1Qcm9tcHRGaWxlKScgLS1zZXR0aW5ncyAnXFwo
+	Y29kZVJldmlld1NldHRpbmdzRmlsZSknIiwibW9kZSI6ImNvZGVSZXZpZXciLCJ0b29s
+	YmFySXRlbXMiOlt7ImtpbmQiOiJtb2RlU3dpdGNoZXIifSx7ImtpbmQiOiJyZWxvYWQi
+	LCJzaG9ydGN1dCI6eyJzZXJpYWxpemVkIjoiMHg3Mi0weDEwMDAwMC0weGYifX0seyJr
+	aW5kIjoiY29kZVJldmlld01vZGVsU2VsZWN0b3IifSx7ImtpbmQiOiJhdXRvU2VuZENs
+	aXBwaW5nc1doZW5JZGxlIn1dLCJraW5kIjp7ImtpbmQiOiJwZWVyIn0sInBlckZpbGVD
+	b21tYW5kIjoiIiwiZGlzcGxheU5hbWUiOiJDb2RlIFJldmlldyIsInVuaXF1ZUlkZW50
+	aWZpZXIiOiJidWlsdGluLmNsYXVkZUNvZGUucmV2aWV3IiwidXJsU3RyaW5nIjoiIiwi
+	cGFyZW50SUQiOiJidWlsdGluLmNsYXVkZUNvZGUubWFpbiJ9XSwibmFtZSI6IkNsYXVk
+	ZSBDb2RlIiwidW5pcXVlSWRlbnRpZmllciI6ImJ1aWx0aW4uY2xhdWRlQ29kZSJ9XQ==
 	</data>
 	<key>findMode_iTerm</key>
 	<integer>0</integer>

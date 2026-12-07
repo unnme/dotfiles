@@ -22,6 +22,7 @@ export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME/npm/npmrc"
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 export USQL_HISTORY="$XDG_STATE_HOME/usql/history"
 export BUN_INSTALL="$HOME/.local"
+export ZK_NOTEBOOK_DIR="$HOME/Library/Mobile Documents/com~apple~CloudDocs/Documents/_NOTES"
 
 # True color support for iTerm2
 export COLORTERM=truecolor

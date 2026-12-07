@@ -14,8 +14,11 @@ alias vi="nvim"
 alias sudo='sudo '
 
 # SSH tunnels
-alias ss-tunnel='ssh -fNL 33611:localhost:33611 skystark-root && echo "https://localhost:33611/whereisxur/panel/"'
-alias ss-tunnel-close='pkill -f "ssh -fNL 33611"'
+alias xui-tunnel='ssh -fNL 44324:127.0.0.1:44324 h2.nexus && echo "http://localhost:44324/ZhmLxYqejOt6LuiHjz/"'
+alias xui-tunnel-close='pkill -f "ssh -fNL 44324"'
 
 # superseedr
 alias ssdr="superseedr"
+
+# zk notes
+alias zke="zk edit --interactive"
