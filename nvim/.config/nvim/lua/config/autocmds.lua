@@ -6,6 +6,10 @@ local augroup = vim.api.nvim_create_augroup
 
 local general = augroup("General", { clear = true })
 
+-- Treesitter handles highlighting; turn LSP semantic tokens off globally so
+-- servers don't compute them on every edit (no per-attach highlight clearing needed).
+vim.lsp.semantic_tokens.enable(false)
+
 autocmd("FileChangedShellPost", {
   callback = function()
     vim.notify("File reloaded automatically", vim.log.levels.INFO, { title = "nvim" })
@@ -74,14 +78,8 @@ autocmd("LspAttach", {
       return
     end
 
-    -- Disable LSP semantic tokens — treesitter handles highlighting
-    local lsp_groups = vim.fn.getcompletion("@lsp", "highlight")
-    for _, group in ipairs(lsp_groups) do
-      vim.api.nvim_set_hl(0, group, {})
-    end
-
     -- Show diagnostics for all project files, not just open buffers
     require("workspace-diagnostics").populate_workspace_diagnostics(client, vim.api.nvim_get_current_buf())
   end,
-  desc = "Disable semantic tokens and populate workspace diagnostics on LSP attach",
+  desc = "Populate workspace diagnostics on LSP attach",
 })

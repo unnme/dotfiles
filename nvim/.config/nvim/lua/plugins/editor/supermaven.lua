@@ -1,7 +1,9 @@
 return {
   {
     "supermaven-inc/supermaven-nvim",
-    event = "InsertEnter",
+    -- Not loaded at startup or on first insert: the plugin loads (and starts its
+    -- agent) only when the <leader>uM toggle is switched on.
+    lazy = true,
     -- Toggle is registered at startup (not in `config`), otherwise it would only
     -- show up in the <leader>u menu after the first InsertEnter loads the plugin.
     init = function()
@@ -30,9 +32,8 @@ return {
       })
     end,
     config = function(_, opts)
+      -- setup() starts the agent itself; this only runs when <leader>uM turns it on.
       require("supermaven-nvim").setup(opts)
-      -- Off by default; enable with <leader>uM
-      require("supermaven-nvim.api").stop()
     end,
     opts = {
       keymaps = {

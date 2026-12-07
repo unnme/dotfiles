@@ -4,7 +4,7 @@ return {
   opts = {
     picker = {
       hidden = true,
-      ignored = true,
+      ignored = false,
       exclude = { "**/node_modules/**", "**/.venv/**" },
       sources = {
         explorer = {
